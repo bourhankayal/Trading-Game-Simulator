@@ -1,0 +1,4 @@
+# Compatibility installer. Prefer: python -m pip install -e ".[dev]"
+pillow>=11,<13
+yfinance>=0.2.66,<0.3
+pytest>=9,<10

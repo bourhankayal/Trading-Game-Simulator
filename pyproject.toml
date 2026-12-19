@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-game"
+version = "0.2.0"
+description = "Turn-based financial market simulation game"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pillow>=11,<13",
+  "yfinance>=0.2.66,<0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9,<10"]
+
+[project.scripts]
+trading-game = "trading_game.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["trading_game*", "game*"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
